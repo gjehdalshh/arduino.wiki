@@ -42,14 +42,17 @@ var param = {
 | user_chkPw | string | true | | 사용자 패스워드확인 |
 | user_nm | string | true | | 사용자 이름 |
 | user_phone | string | true | - 없이 작성 | 사용자 전화번호 |
+#### Request Body:
 ```css
 POST /user/login HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
 Host: localhost
-
 {
-	"id" : "gjehdalshh@naver.com",
-	"user_nm" : "gjehdals"
+	"user_id" : "admin@naver.com",
+	"user_pw" : "admin1",
+	"user_chkPw" : "admin1",
+	"user_nm" : "어드민",
+	"user_phone" : "01011111111"
 }
 ```
