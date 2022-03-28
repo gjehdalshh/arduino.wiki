@@ -22,7 +22,7 @@
 <pre>
 <code>
 {
-<span style="color: #FFFFFF">POST</span>
+<span style="color:red">내용</span>
 	"id" : "gjehdalshh@naver.com",
 	"user_nm" : "gjehdals"
 }
