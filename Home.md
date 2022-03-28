@@ -19,12 +19,12 @@
 | Url | `appication/json;charset=UTF-8` | true | |
 
 
-`
+POST /user/login HTTP/1.1
+Content-Type: application/json;charset-UTF-8
+Accept: application/json;charset-UTF-8
+Host: localhost
+
 {
-	**"id"** : "gjehdalshh@naver.com",
+	"id" : "gjehdalshh@naver.com",
 	__"user_nm"__ : "gjehdals"
 }
-`
-__"user_nm"__ : "gjehdals"
-
-```asd```
