@@ -9,10 +9,10 @@
 |:---:|:---:|
 | Tomcat 개발서버 | `http://localhost:8090` |
 | WAS 배포 서버 | `http://3.35.247.152:8080` |
-
-| 값 | 의미 | 기본값 |
-|---|:---:|---:|
-| `static` | 유형(기준) 없음 / 배치 불가능 | `static` |
-| `relative` | 요소 자신을 기준으로 배치 |  |
-| `absolute` | 위치 상 부모(조상)요소를 기준으로 배치 |  |
-| `fixed` | 브라우저 창을 기준으로 배치 |  |
+<br></br>
+### Base header
+| 이름 | 입력 | 필수값 | 설명 |
+|:---|:---|:---|:---|
+| Accept | `appication/json;charset=UTF-8` | true | |
+| Content-Type | `appication/json;charset=UTF-8` | true | |
+| Url | `appication/json;charset=UTF-8` | true | |
