@@ -17,19 +17,14 @@
 | Accept | `appication/json;charset=UTF-8` | true | |
 | Content-Type | `appication/json;charset=UTF-8` | true | |
 | Url | `appication/json;charset=UTF-8` | true | |
-<pre>
-<code>
-{
-	"id" : "gjehdalshh@naver.com",
-	"user_nm" : "gjehdals"
-}
-</pre>
-</code>
 
 
 ~~~
 {
+<span style="color: red">POST</span>
 	"id" : "gjehdalshh@naver.com",
 	"user_nm" : "gjehdals"
 }
 ~~~
+
+~~~POST
