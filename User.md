@@ -121,3 +121,44 @@ Content-Type: application/json;charset-UTF-8
 	"message" : "data.result.user_nm 님의 아이디는 data.result.user_id 입니다."
 }
 ```
+<br></br>
+### 비밀번호찾기
+#### /user/findPw
+### Request
+#### Request Field:
+| 필드명 | 타입 | 필수값 | 양식 | 설명 |
+|:---|:---|:---|:---| :--- |
+| user_nm | string | true |  | 사용자 이름 |
+| user_ph | string | true | - 없이 작성 | 사용자 전화번호 |
+| user_id | string | true | 이메일 형식 | 사용자 아이디 |
+#### Request HTTP Example:
+```css
+POST /user/login HTTP/1.1
+Content-Type: application/json;charset-UTF-8
+Accept: application/json;charset-UTF-8
+Host: localhost
+{
+	"user_nm" : "어드민",
+	"user_ph" : "01012345678"
+	"user_id" : "admin@naver.com"
+}
+```
+### Response
+#### Response Field:
+| 필드명 | 타입 | 필수값 | 양식 | 설명 |
+|:---|:---|:---|:---| :--- |
+| stateCode | Number | true | | 상태 코드 |
+| stateMessage | string | true | | 상태 메세지 |
+| resultCode | string | true | | 결과 코드 |
+| message | string | true | | 결과 메세지 |
+#### Response HTTP Example:
+```css
+HTTP/1.1 200 OK
+Content-Type: application/json;charset-UTF-8
+{
+	"stateCode" : 200,
+	"stateMessage" : "OK",
+	"resultCode" : "result",
+	"message" : "이메일의 보안 코드를 확인해주세요."
+}
+```
