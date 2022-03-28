@@ -18,7 +18,7 @@
 | Content-Type | `appication/json;charset=UTF-8` | true | |
 | Url | `appication/json;charset=UTF-8` | true | |
 
-```
+```css
 POST /user/login HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
