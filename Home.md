@@ -19,15 +19,9 @@
 | Url | `appication/json;charset=UTF-8` | true | |
 
 
-<pre>
-<code>
+~~~
 {
-<span style="color:red">내용</span>
 	"id" : "gjehdalshh@naver.com",
-	"user_nm" : "gjehdals"
+	**"user_nm"** : "gjehdals"
 }
-</pre>
-</code>
-```
-asdsad
-```POST
+~~~
