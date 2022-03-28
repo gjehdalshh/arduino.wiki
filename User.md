@@ -310,7 +310,7 @@ Host: localhost
 | i_user | Number | true | | 사용자 고유 번호 |
 | i_score | Number | true | | 점수 고유 번호 |
 | music_score | Number | true |  | 점수 기록 |
-| r_dt | string | true | | 작성 시간 |
+| r_dt | string | true | current_timestamp() | 작성 시간 |
 | i_music | Number | true | | 음악 고유 번호 |
 | music_title | string | true | | 음악 제목 |
 #### Response HTTP Example:
@@ -353,7 +353,7 @@ Host: localhost
 | board.user_nm | string | true | | 게시글 작성자 이름 |
 | i_board | Number | true | | 게시글 고유 번호 |
 | board_title | Number | true |  | 게시글 제목|
-| m_dt | string | true | | 수정 시간 |
+| m_dt | string | true | current_timestamp() | 수정 시간 |
 | board_hit | string | true | | 게시글 조회수 |
 | count(i_favorite_board) | Number | true | | 게시글 좋아요 수 |
 | count(i_board_cmt) | Number | true | | 게시글 댓글 수 |
