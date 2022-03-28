@@ -1,14 +1,3 @@
-var param = {
-		user_id: id.value,
-		user_pw: pw.value,
-		user_chkPw: chkPw.value,
-		user_nm: name.value,
-		user_nick: nick.value,
-		user_phone: phone.value
-	}
-
-
-
 # Arduino Project V.1 API Document
 ## 소개
 ##### 아두이노 프로젝트 API 문서입니다.
