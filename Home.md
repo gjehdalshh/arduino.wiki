@@ -44,7 +44,7 @@ var param = {
 | user_phone | string | true | - 없이 작성 | 사용자 전화번호 |
 #### Request HTTP Example:
 ```css
-POST /user/login HTTP/1.1
+POST /user/join HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
 Host: localhost
