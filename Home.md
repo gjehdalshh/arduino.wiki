@@ -17,7 +17,19 @@
 | Accept | `appication/json;charset=UTF-8` | true | |
 | Content-Type | `appication/json;charset=UTF-8` | true | |
 | Url | `appication/json;charset=UTF-8` | true | |
-
+<br></br>
+### UserController
+### 회원가입
+#### /user/join
+<br></br>
+### Request
+#### Request Field:
+| 필드명 | 타입 | 필수값 | 양식 | 설명 |
+|:---|:---|:---|:---| :--- |
+| user_id | `appication/json;charset=UTF-8` | true | |
+| user_pw | `appication/json;charset=UTF-8` | true | |
+| user_chkPw | `appication/json;charset=UTF-8` | true | |
+| user_chkPw | `appication/json;charset=UTF-8` | true | |
 ```css
 POST /user/login HTTP/1.1
 Content-Type: application/json;charset-UTF-8
@@ -26,7 +38,6 @@ Host: localhost
 
 {
 	"id" : "gjehdalshh@naver.com",
-	__"user_nm"__ : "gjehdals"
+	"user_nm" : "gjehdals"
 }
 ```
-<span style="color:yellow">노란 글씨입니다.</span>
