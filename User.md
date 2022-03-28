@@ -1,7 +1,6 @@
 ### UserController
 ### 회원가입
 #### /user/join
-<br></br>
 ### Request
 #### Request Field:
 | 필드명 | 타입 | 필수값 | 양식 | 설명 |
@@ -42,5 +41,44 @@ Content-Type: application/json;charset-UTF-8
 	"stateMessage" : "OK",
 	"resultCode" : "result",
 	"message" : "회원가입이 성공하였습니다."
+}
+```
+<br></br>
+### 로그인
+#### /user/login
+### Request
+#### Request Field:
+| 필드명 | 타입 | 필수값 | 양식 | 설명 |
+|:---|:---|:---|:---| :--- |
+| user_id | string | true | email 형식 | 사용자 아이디 |
+| user_pw | string | true | bcrypt | 사용자 패스워드 |
+#### Request HTTP Example:
+```css
+POST /user/login HTTP/1.1
+Content-Type: application/json;charset-UTF-8
+Accept: application/json;charset-UTF-8
+Host: localhost
+{
+	"user_id" : "admin@naver.com",
+	"user_pw" : "admin1"
+}
+```
+### Response
+#### Response Field:
+| 필드명 | 타입 | 필수값 | 양식 | 설명 |
+|:---|:---|:---|:---| :--- |
+| stateCode | Number | true | | 상태 코드 |
+| stateMessage | string | true | | 상태 메세지 |
+| resultCode | string | true | | 결과 코드 |
+| message | string | true | | 결과 메세지 |
+#### Response HTTP Example:
+```css
+HTTP/1.1 200 OK
+Content-Type: application/json;charset-UTF-8
+{
+	"stateCode" : 200,
+	"stateMessage" : "OK",
+	"resultCode" : "result",
+	"message" : "로그인이 성공하였습니다."
 }
 ```
