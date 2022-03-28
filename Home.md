@@ -19,12 +19,15 @@
 | Url | `appication/json;charset=UTF-8` | true | |
 
 
-~~~
+<pre>
+<code>
 {
 <span style="color: red">POST</span>
 	"id" : "gjehdalshh@naver.com",
 	"user_nm" : "gjehdals"
 }
+</pre>
+</code>
 ~~~
 
 ~~~POST
