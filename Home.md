@@ -42,7 +42,7 @@ var param = {
 | user_chkPw | string | true | | 사용자 패스워드확인 |
 | user_nm | string | true | | 사용자 이름 |
 | user_phone | string | true | - 없이 작성 | 사용자 전화번호 |
-#### Request Body:
+#### Request HTTP Example:
 ```css
 POST /user/login HTTP/1.1
 Content-Type: application/json;charset-UTF-8
