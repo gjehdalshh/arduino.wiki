@@ -21,7 +21,7 @@
 
 ```css
 {
-	"id" : "gjehdalshh@naver.com",
+	**"id"** : "gjehdalshh@naver.com",
 	__"user_nm"__ : "gjehdals"
 }
 ```
