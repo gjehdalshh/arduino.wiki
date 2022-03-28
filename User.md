@@ -83,7 +83,7 @@ Content-Type: application/json;charset-UTF-8
 }
 ```
 <br></br>
-### 아이디찾기
+### 아이디 찾기
 #### /user/findId
 ### Request
 #### Request Field:
@@ -122,7 +122,7 @@ Content-Type: application/json;charset-UTF-8
 }
 ```
 <br></br>
-### 비밀번호찾기
+### 비밀번호 찾기
 #### /user/findPw
 ### Request
 #### Request Field:
@@ -163,25 +163,23 @@ Content-Type: application/json;charset-UTF-8
 }
 ```
 <br></br>
-### 회원 정보 페이지
-#### /user/myInfo
+### 비밀번호 변경
+#### /user/changePw
 ### Request
 #### Request Field:
 | 필드명 | 타입 | 필수값 | 양식 | 설명 |
 |:---|:---|:---|:---| :--- |
-| user_nm | string | true |  | 사용자 이름 |
-| user_ph | string | true | - 없이 작성 | 사용자 전화번호 |
-| user_id | string | true | 이메일 형식 | 사용자 아이디 |
+| i_user | Number | true |  | 사용자 고유 번호 |
+| newPw | string | true |  | 사용자 새 비밀번호 |
 #### Request HTTP Example:
 ```css
-POST /user/login HTTP/1.1
+PATCH /user/login HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
 Host: localhost
 {
-	"user_nm" : "어드민",
-	"user_ph" : "01012345678"
-	"user_id" : "admin@naver.com"
+	"i_user" : 1,
+	"newPw" : "admin2"
 }
 ```
 ### Response
@@ -194,12 +192,53 @@ Host: localhost
 | message | string | true | | 결과 메세지 |
 #### Response HTTP Example:
 ```css
+HTTP/1.1 201 Created
+Content-Type: application/json;charset-UTF-8
+{
+	"stateCode" : 201,
+	"stateMessage" : "Created",
+	"resultCode" : "result",
+	"message" : "비밀번호가 변경되었습니다."
+}
+```
+<br></br>
+### 회원 정보 페이지
+#### /user/myInfo
+### Request
+#### Request Field:
+| 필드명 | 타입 | 필수값 | 양식 | 설명 |
+|:---|:---|:---|:---| :--- |
+| i_user | Number | true |  | 사용자 고유 번호 |
+#### Request HTTP Example:
+```css
+GET /user/login HTTP/1.1
+Content-Type: application/json;charset-UTF-8
+Accept: application/json;charset-UTF-8
+Host: localhost
+{
+	"i_user" : 1
+}
+```
+### Response
+#### Response Field:
+| 필드명 | 타입 | 필수값 | 양식 | 설명 |
+|:---|:---|:---|:---| :--- |
+| i_user | Number | true | | 사용자 고유 번호 |
+| user_nm | string | true | | 사용자 이름 |
+| user_id | string | true | email 형식 | 사용자 아이디 |
+| user_pw | string | true | | 사용자 비밀번호 |
+| user_phone | string | true | - 없이 작성 | 사용자 전화번호 |
+| user_img | string | true | | 사용자 이미지 |
+#### Response HTTP Example:
+```css
 HTTP/1.1 200 OK
 Content-Type: application/json;charset-UTF-8
 {
-	"stateCode" : 200,
-	"stateMessage" : "OK",
-	"resultCode" : "result",
-	"message" : "이메일의 보안 코드를 확인해주세요."
+	"i_user" : 1,
+	"user_nm" : "어드민",
+	"user_id" : "admin@naver.com",
+	"user_pw" : "admin1"
+	"user_phone" : "01012345678",
+	"user_img" : "img.jpg"
 }
 ```
