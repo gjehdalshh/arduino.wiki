@@ -243,7 +243,7 @@ Content-Type: application/json;charset-UTF-8
 }
 ```
 <br></br>
-### 내 글 목록, 실전 기록, 스크랩
+### 내 글 목록
 #### /user/myList
 ### Request
 #### Request Field:
@@ -266,7 +266,7 @@ Host: localhost
 |:---|:---|:---|:---| :--- |
 | i_user | Number | true | | 사용자 고유 번호 |
 | i_board | Number | true | | 게시글 고유 번호 |
-| i_board_list | Number | true |  | 게시판 고유 번호 |
+| i_board_list | Number | true |  | 게시판 종류 고유 번호 |
 | board_list_nm | string | true | | 게시판 제목 |
 | board_title | string | true | | 게시글 제목 |
 | board_hit | string | true | | 게시판 조회수 |
@@ -283,5 +283,46 @@ Content-Type: application/json;charset-UTF-8
 	"board_title" : "테스트 공지사항입니다."
 	"board_hit" : 4,
 	"m_dt" : "2021-11-16 16:37:36"
+}
+```
+<br></br>
+### 실전 기록
+#### /user/myList
+### Request
+#### Request Field:
+| 필드명 | 타입 | 필수값 | 양식 | 설명 |
+|:---|:---|:---|:---| :--- |
+| i_user | Number | true |  | 사용자 고유 번호 |
+#### Request HTTP Example:
+```css
+GET /user/login HTTP/1.1
+Content-Type: application/json;charset-UTF-8
+Accept: application/json;charset-UTF-8
+Host: localhost
+{
+	"i_user" : 1
+}
+```
+### Response
+#### Response Field:
+| 필드명 | 타입 | 필수값 | 양식 | 설명 |
+|:---|:---|:---|:---| :--- |
+| i_user | Number | true | | 사용자 고유 번호 |
+| i_score | Number | true | | 점수 고유 번호 |
+| music_score | Number | true |  | 점수 기록 |
+| r_dt | string | true | | 작성 시간 |
+| i_music | string | true | | 음악 고유 번호 |
+| music_title | string | true | | 음악 제목 |
+#### Response HTTP Example:
+```css
+HTTP/1.1 200 OK
+Content-Type: application/json;charset-UTF-8
+{
+	"i_user" : 1,
+	"i_score" : 1,
+	"music_score" : 1,
+	"r_dt" : "2021-11-16 16:37:36",
+	"i_music" : 1,
+	"music_title" : "TOMBOY"
 }
 ```
