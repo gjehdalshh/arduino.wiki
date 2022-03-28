@@ -19,12 +19,12 @@
 | Url | `appication/json;charset=UTF-8` | true | |
 
 
-```css
+`
 {
 	**"id"** : "gjehdalshh@naver.com",
 	__"user_nm"__ : "gjehdals"
 }
-```
+`
 __"user_nm"__ : "gjehdals"
 
 ```asd```
