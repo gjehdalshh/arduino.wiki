@@ -1,3 +1,14 @@
+var param = {
+		user_id: id.value,
+		user_pw: pw.value,
+		user_chkPw: chkPw.value,
+		user_nm: name.value,
+		user_nick: nick.value,
+		user_phone: phone.value
+	}
+
+
+
 # Arduino Project V.1 API Document
 ## 소개
 ##### 아두이노 프로젝트 API 문서입니다.
@@ -26,10 +37,11 @@
 #### Request Field:
 | 필드명 | 타입 | 필수값 | 양식 | 설명 |
 |:---|:---|:---|:---| :--- |
-| user_id | `appication/json;charset=UTF-8` | true | |
-| user_pw | `appication/json;charset=UTF-8` | true | |
-| user_chkPw | `appication/json;charset=UTF-8` | true | |
-| user_chkPw | `appication/json;charset=UTF-8` | true | |
+| user_id | string | true | email 형식 | 사용자 아이디 |
+| user_pw | string | true | bcrypt | 사용자 패스워드 |
+| user_chkPw | string | true | | 사용자 패스워드확인 |
+| user_nm | string | true | | 사용자 이름 |
+| user_phone | string | true | - 없이 작성 | 사용자 전화번호 |
 ```css
 POST /user/login HTTP/1.1
 Content-Type: application/json;charset-UTF-8
