@@ -51,7 +51,7 @@ Content-Type: application/json;charset-UTF-8
 | i_cmt | Number | true | | 사용자 고유 번호 |
 #### Request HTTP Example:
 ```css
-POST /favoriteBoard HTTP/1.1
+DELETE /favoriteBoard HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
 Host: localhost
