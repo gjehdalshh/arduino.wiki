@@ -194,7 +194,7 @@ Host: localhost
 | message | string | true | | 결과 메세지 |
 #### Response HTTP Example:
 ```css
-HTTP/1.1 201 Accepted
+HTTP/1.1 201 Created
 Content-Type: application/json;charset-UTF-8
 {
 	"stateCode" : 201,
