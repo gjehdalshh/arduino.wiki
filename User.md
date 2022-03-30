@@ -133,7 +133,7 @@ Content-Type: application/json;charset-UTF-8
 | user_id | string | true | 이메일 형식 | 사용자 아이디 |
 #### Request HTTP Example:
 ```css
-POST /user/login HTTP/1.1
+POST /user/findPw HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
 Host: localhost
