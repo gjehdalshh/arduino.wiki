@@ -205,7 +205,7 @@ Content-Type: application/json;charset-UTF-8
 ```
 <br></br>
 ### 회원 정보 페이지
-#### /user/myInfo
+#### /user/myProfile
 ### Request
 #### Request Field:
 | 필드명 | 타입 | 필수값 | 양식 | 설명 |
@@ -213,7 +213,7 @@ Content-Type: application/json;charset-UTF-8
 | i_user | Number | true |  | 사용자 고유 번호 |
 #### Request HTTP Example:
 ```css
-GET /user/login HTTP/1.1
+GET /user/myProfile HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
 Host: localhost
@@ -246,7 +246,8 @@ Content-Type: application/json;charset-UTF-8
 ```
 <br></br>
 ### 내 글 목록
-#### /user/myList
+#### jsp mapping /user/myList
+#### /user/myPosts
 ### Request
 #### Request Field:
 | 필드명 | 타입 | 필수값 | 양식 | 설명 |
@@ -254,7 +255,7 @@ Content-Type: application/json;charset-UTF-8
 | i_user | Number | true |  | 사용자 고유 번호 |
 #### Request HTTP Example:
 ```css
-GET /user/login HTTP/1.1
+GET /user/myPosts HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
 Host: localhost
@@ -289,7 +290,8 @@ Content-Type: application/json;charset-UTF-8
 ```
 <br></br>
 ### 실전 기록
-#### /user/myList
+#### jsp mapping /user/myList
+#### /user/records
 ### Request
 #### Request Field:
 | 필드명 | 타입 | 필수값 | 양식 | 설명 |
@@ -297,7 +299,7 @@ Content-Type: application/json;charset-UTF-8
 | i_user | Number | true |  | 사용자 고유 번호 |
 #### Request HTTP Example:
 ```css
-GET /user/login HTTP/1.1
+GET /user/records HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
 Host: localhost
@@ -330,7 +332,8 @@ Content-Type: application/json;charset-UTF-8
 ```
 <br></br>
 ### 스크랩
-#### /user/myList
+#### jsp mapping /user/myList
+#### /user/storage
 ### Request
 #### Request Field:
 | 필드명 | 타입 | 필수값 | 양식 | 설명 |
@@ -338,7 +341,7 @@ Content-Type: application/json;charset-UTF-8
 | i_user | Number | true |  | 사용자 고유 번호 |
 #### Request HTTP Example:
 ```css
-GET /user/login HTTP/1.1
+GET /user/storage HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
 Host: localhost
