@@ -73,11 +73,11 @@ Host: localhost
 | message | string | true | | 결과 메세지 |
 #### Response HTTP Example:
 ```css
-HTTP/1.1 200 OK
+HTTP/1.1 201 Created
 Content-Type: application/json;charset-UTF-8
 {
-	"stateCode" : 200,
-	"stateMessage" : "OK",
+	"stateCode" : 201,
+	"stateMessage" : "Created",
 	"resultCode" : "result",
 	"message" : "로그인이 성공하였습니다."
 }
