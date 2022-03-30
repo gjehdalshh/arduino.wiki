@@ -171,15 +171,17 @@ Content-Type: application/json;charset-UTF-8
 |:---|:---|:---|:---| :--- |
 | i_user | Number | true |  | 사용자 고유 번호 |
 | newPw | string | true |  | 사용자 새 비밀번호 |
+| newChkPw | string | true |  | 사용자 새 비밀번호 확인 |
 #### Request HTTP Example:
 ```css
-PATCH /user/login HTTP/1.1
+PATCH /user/changePw HTTP/1.1
 Content-Type: application/json;charset-UTF-8
 Accept: application/json;charset-UTF-8
 Host: localhost
 {
 	"i_user" : 1,
 	"newPw" : "admin2"
+	"newChkPw" : "admin2"
 }
 ```
 ### Response
