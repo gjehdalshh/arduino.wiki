@@ -280,7 +280,7 @@ Host: localhost
 | board.i_user | Number | true | | 게시글 작성자 고유 번호 |
 | board.user_nm | string | true | | 게시글 작성자 이름 |
 | count(i_favorite_board) | Number | true | | 게시글 좋아요 수 |
-| count(i_board_storage) | Number | true | | 게시글 스크랩 수 |
+| count(i_board_scrap) | Number | true | | 게시글 스크랩 수 |
 | i_cmt | Number | true | | 댓글 고유 번호 |
 | cmt.i_user | Number | true | | 댓글 작성자 고유 번호 |
 | cmt.user_nm | string | true | | 댓글 작성자 이름 |
